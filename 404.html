@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | The Waffle Crunch</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body class="bg-background text-text font-sans antialiased min-h-screen flex items-center justify-center relative overflow-hidden transition-colors duration-300">
+
+    <div class="container mx-auto px-6 text-center relative z-10">
+        <h1 class="text-9xl font-display font-bold text-primary mb-4 animate-pulse-slow">404</h1>
+        <h2 class="text-3xl font-display font-medium mb-6">Oops! We dropped the waffle.</h2>
+        <p class="text-text/70 mb-10 max-w-md mx-auto">The page you are looking for doesn't exist or has been moved. Let's get you back to the delicious stuff.</p>
+        <a href="/" class="btn-primary">Back to Home</a>
+    </div>
+
+    <!-- Floating Background Elements -->
+    <div class="absolute top-10 left-10 w-24 h-24 bg-accent/20 rounded-full blur-xl animate-float"></div>
+    <div class="absolute bottom-10 right-10 w-32 h-32 bg-primary/10 rounded-full blur-xl animate-float delay-150"></div>
+
+    <script>
+        // Simple dark mode check for 404 page
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.body.classList.add('dark');
+        }
+    </script>
+</body>
+</html>

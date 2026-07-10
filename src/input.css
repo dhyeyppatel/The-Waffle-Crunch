@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-background text-text font-sans antialiased transition-colors duration-300;
+  }
+
+  body.dark {
+    @apply bg-darkBg text-darkText;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight text-primary;
+  }
+  
+  body.dark h1, body.dark h2, body.dark h3, body.dark h4, body.dark h5, body.dark h6 {
+    @apply text-secondary;
+  }
+
+  /* Custom Selection */
+  ::selection {
+    @apply bg-accent text-white;
+  }
+}
+
+@layer components {
+  .glass-nav {
+    @apply bg-white/80 backdrop-blur-md border-b border-secondary/50 transition-all duration-300;
+  }
+  
+  body.dark .glass-nav {
+    @apply bg-darkSurface/80 border-primary/50;
+  }
+
+  .glass-card {
+    @apply bg-white/60 backdrop-blur-lg border border-white/20 shadow-soft rounded-2xl overflow-hidden hover:shadow-xl transition-all duration-300 hover:-translate-y-1;
+  }
+
+  body.dark .glass-card {
+    @apply bg-darkSurface/60 border-primary/20 shadow-none;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-full bg-primary text-white font-medium transition-all duration-300 hover:bg-opacity-90 hover:shadow-glow hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-accent {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-full bg-accent text-white font-medium transition-all duration-300 hover:bg-opacity-90 hover:shadow-glow hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-full border border-primary text-primary font-medium transition-all duration-300 hover:bg-primary hover:text-white hover:-translate-y-0.5 active:translate-y-0;
+  }
+  
+  body.dark .btn-outline {
+    @apply border-secondary text-secondary hover:bg-secondary hover:text-primary;
+  }
+}
+
+/* Custom Utilities for Hide Scrollbar */
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Loading Screen */
+#loader {
+  @apply fixed inset-0 z-[10000] bg-background flex flex-col items-center justify-center transition-opacity duration-500;
+}
+body.dark #loader {
+  @apply bg-darkBg;
+}
+
+/* Reveal Animations triggered by JS */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+}
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Specific Delay Utilities */
+.delay-100 { transition-delay: 100ms; }
+.delay-200 { transition-delay: 200ms; }
+.delay-300 { transition-delay: 300ms; }
+
+/* Image Hover Zoom */
+.img-zoom-container {
+  @apply overflow-hidden rounded-2xl;
+}
+.img-zoom-container img {
+  @apply transition-transform duration-700 ease-out;
+}
+.img-zoom-container:hover img {
+  @apply scale-110;
+}

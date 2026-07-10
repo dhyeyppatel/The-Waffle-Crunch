@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Waffle Crunch | Best Waffles, Croffles & Bubble Tea in Vadodara</title>
+    <meta name="description" content="Experience premium waffles, croffles, mini pancakes, brownies, bubble tea and handcrafted desserts at The Waffle Crunch, Gujarat's First Croffle Spot in Vadodara.">
+    <meta name="keywords" content="The Waffle Crunch, The Waffle Crunch Vadodara, Best Waffles Vadodara, Best Croffle Vadodara, Belgian Waffle Vadodara, Bubble Tea Vadodara, Mini Pancakes Vadodara, Dessert Cafe Vadodara, Chocolate Waffles Vadodara, Brownies Vadodara, Best Dessert Cafe Vadodara, Race Course Dessert, Natubhai Circle Cafe, Alkapuri Dessert Cafe">
+    
+    <!-- PWA & SEO -->
+    <link rel="canonical" href="https://www.thewafflecrunch.com/">
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#4B2E2A">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="The Waffle Crunch | Best Waffles, Croffles & Bubble Tea in Vadodara">
+    <meta property="og:description" content="Experience premium waffles, croffles, mini pancakes, brownies, bubble tea and handcrafted desserts at The Waffle Crunch, Gujarat's First Croffle Spot in Vadodara.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.thewafflecrunch.com/">
+    <meta property="og:image" content="https://ar-hosting.pages.dev/1783713934879.jpg">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <!-- Preload Fonts & Hero Image -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preload" as="image" href="https://ar-hosting.pages.dev/1783713941522.jpg">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Restaurant",
+          "@id": "https://www.thewafflecrunch.com/#restaurant",
+          "name": "The Waffle Crunch",
+          "image": "https://ar-hosting.pages.dev/1783713934879.jpg",
+          "url": "https://www.thewafflecrunch.com/",
+          "telephone": "+919998336898",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "GF 11/12, Arundeep Complex, Alkapuri Road, Near Natubhai Circle, Paris Nagar, Diwalipura",
+            "addressLocality": "Vadodara",
+            "addressRegion": "Gujarat",
+            "postalCode": "390007",
+            "addressCountry": "IN"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "22.3149",
+            "longitude": "73.1673"
+          },
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "11:00",
+            "closes": "23:30"
+          },
+          "servesCuisine": ["Dessert", "Waffles", "Beverages"],
+          "priceRange": "₹₹"
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="bg-background text-text dark:text-darkText font-sans antialiased selection:bg-accent selection:text-white transition-colors duration-300">
+
+    <!-- Custom Cursor -->
+    
+
+    <!-- Loading Screen -->
+    <div id="loader" class="fixed inset-0 z-[100] bg-background flex items-center justify-center">
+        <div class="text-center">
+            <div class="text-4xl font-display font-bold text-primary animate-pulse">The Waffle Crunch</div>
+            <div class="mt-4 w-48 h-1 bg-secondary mx-auto overflow-hidden rounded-full">
+                <div class="h-full bg-accent w-full animate-[progress_1s_ease-in-out]"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress -->
+    <div class="fixed top-0 left-0 w-full h-1 z-50">
+        <div id="scroll-progress" class="h-full bg-accent w-0 transition-all duration-150"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-40 transition-all duration-300 py-6 px-6 lg:px-12">
+        <div class="max-w-7xl mx-auto flex items-center justify-between glass-nav rounded-full px-6 py-4">
+            <a href="#" class="text-2xl font-display font-bold text-primary tracking-tight z-50">TWC.</a>
+            
+            <div class="hidden lg:flex items-center gap-8">
+                <a href="#menu" class="text-sm font-medium hover:text-accent transition-colors">Menu</a>
+                <a href="#about" class="text-sm font-medium hover:text-accent transition-colors">Our Story</a>
+                <a href="#gallery" class="text-sm font-medium hover:text-accent transition-colors">Gallery</a>
+                <a href="#visit" class="text-sm font-medium hover:text-accent transition-colors">Visit Us</a>
+                <button id="theme-toggle" class="p-2 rounded-full hover:bg-secondary/50 transition-colors" aria-label="Toggle Dark Mode">
+                    <svg class="w-5 h-5 dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+                    <svg class="w-5 h-5 hidden dark:block text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                </button>
+            </div>
+            
+            <div class="hidden lg:block">
+                <a href="#visit" class="btn-primary py-2.5 px-6 text-sm">Order Now</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="lg:hidden p-2 z-50" aria-label="Menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="fixed inset-0 bg-background/95 backdrop-blur-xl z-40 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col items-center justify-center gap-8">
+            <a href="#menu" class="mobile-link text-3xl font-display font-medium">Menu</a>
+            <a href="#about" class="mobile-link text-3xl font-display font-medium">Our Story</a>
+            <a href="#gallery" class="mobile-link text-3xl font-display font-medium">Gallery</a>
+            <a href="#visit" class="mobile-link text-3xl font-display font-medium">Visit Us</a>
+            <a href="#visit" class="mobile-link btn-primary text-lg px-8 py-3">Order Now</a>
+        </div>
+    </nav>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919998336898" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-40 bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:scale-110 hover:shadow-xl transition-all duration-300" aria-label="WhatsApp Us">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    </a>
+
+    <!-- Back to Top -->
+    <button id="back-to-top" class="fixed bottom-24 right-6 z-40 bg-primary text-white p-3 rounded-full shadow-lg opacity-0 translate-y-10 transition-all duration-300 hover:bg-accent" aria-label="Back to Top">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path></svg>
+    </button>
+
+    <!-- HERO SECTION -->
+    <header class="relative min-h-screen flex items-center pt-24 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-background/80 dark:bg-darkBg/80 z-10"></div>
+            <!-- Parallax Background Image -->
+            <div id="hero-bg" class="absolute inset-0 bg-[url('https://ar-hosting.pages.dev/1783713941522.jpg')] bg-cover bg-center transition-transform duration-[10s] scale-105"></div>
+        </div>
+        
+        <div class="container mx-auto px-6 relative z-10 text-center max-w-4xl">
+            <div class="inline-block mb-4 px-4 py-1.5 rounded-full bg-secondary/80 text-primary text-xs font-semibold uppercase tracking-wider backdrop-blur-sm reveal">
+                Gujarat's First Croffle Spot
+            </div>
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-display font-bold mb-6 leading-[1.1] reveal delay-100">
+                Every Bite,<br>
+                <span class="text-accent italic font-medium">Pure Happiness.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-text/80 dark:text-darkText/80 mb-10 max-w-2xl mx-auto reveal delay-200 font-light">
+                Freshly prepared waffles, croffles, mini pancakes, brownies, bubble tea and premium desserts crafted with the finest ingredients in Vadodara.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 reveal delay-300">
+                <a href="#menu" class="btn-primary w-full sm:w-auto">Explore Menu</a>
+                <a href="#visit" class="btn-outline w-full sm:w-auto">Visit Us</a>
+            </div>
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="absolute top-1/4 left-10 w-32 h-32 bg-[url('https://ar-hosting.pages.dev/1783713865628.photo-1587314168485-3236d6710814')] bg-cover rounded-full shadow-2xl animate-float opacity-80 z-10 hidden md:block border-4 border-white"></div>
+        <div class="absolute bottom-1/4 right-10 w-40 h-40 bg-[url('https://ar-hosting.pages.dev/1783713868151.photo-1551024506-0bccd828d307')] bg-cover rounded-full shadow-2xl animate-float opacity-80 z-10 hidden md:block border-4 border-white" style="animation-delay: 2s;"></div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2 reveal delay-300 z-10">
+            <span class="text-xs font-medium uppercase tracking-widest text-text/60 dark:text-darkText/60">Scroll</span>
+            <div class="w-[1px] h-12 bg-text/20 relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-full h-1/2 bg-accent animate-[ping_2s_ease-in-out_infinite]"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- WHY CHOOSE US -->
+    <section id="features" class="py-24 bg-white dark:bg-darkSurface transition-colors duration-300">
+        <div class="container mx-auto px-6 max-w-7xl">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">The Premium Difference</h2>
+                <p class="text-text/70 dark:text-darkText/70 max-w-2xl mx-auto">We believe in quality over everything. Every dessert is crafted with passion and precision.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Feature 1 -->
+                <div class="glass-card p-8 text-center reveal delay-100">
+                    <div class="w-16 h-16 mx-auto bg-secondary rounded-full flex items-center justify-center mb-6 text-primary">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Fresh Ingredients</h3>
+                    <p class="text-text/70 dark:text-darkText/70 text-sm">We source only the finest, freshest ingredients to ensure every bite is perfect.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="glass-card p-8 text-center reveal delay-200">
+                    <div class="w-16 h-16 mx-auto bg-secondary rounded-full flex items-center justify-center mb-6 text-primary">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Made Fresh</h3>
+                    <p class="text-text/70 dark:text-darkText/70 text-sm">Every order is prepared fresh on the spot. No pre-made compromises.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="glass-card p-8 text-center reveal delay-300">
+                    <div class="w-16 h-16 mx-auto bg-secondary rounded-full flex items-center justify-center mb-6 text-primary">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Belgian Chocolate</h3>
+                    <p class="text-text/70 dark:text-darkText/70 text-sm">We use authentic, premium Belgian chocolate for that rich, luxurious taste.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="glass-card p-8 text-center reveal delay-100">
+                    <div class="w-16 h-16 mx-auto bg-secondary rounded-full flex items-center justify-center mb-6 text-primary">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 21v-4m0 0V5a2 2 0 012-2h6.5l1 1H21l-3 6 3 6h-8.5l-1-1H5a2 2 0 00-2 2zm9-13.5V9"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">First Croffle Spot</h3>
+                    <p class="text-text/70 dark:text-darkText/70 text-sm">Proud to be Gujarat's very first authentic croffle destination.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIGNATURE MENU -->
+    <section id="menu" class="py-24 relative">
+        <div class="container mx-auto px-6 max-w-7xl">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-8 reveal">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4">Our Menu</h2>
+                    <p class="text-text/70 dark:text-darkText/70 max-w-lg">Explore our handcrafted selection of premium desserts and refreshing beverages.</p>
+                </div>
+                <!-- Filter Buttons -->
+                <div class="flex flex-wrap gap-2 md:gap-4" id="menu-filters">
+                    <button class="filter-btn active px-6 py-2 rounded-full border border-primary text-sm font-medium transition-all bg-primary text-white" data-filter="all">All</button>
+                    <button class="filter-btn px-6 py-2 rounded-full border border-primary text-sm font-medium transition-all hover:bg-primary hover:text-white dark:border-secondary dark:hover:bg-secondary dark:hover:text-primary" data-filter="waffles">Waffles & Croffles</button>
+                    <button class="filter-btn px-6 py-2 rounded-full border border-primary text-sm font-medium transition-all hover:bg-primary hover:text-white dark:border-secondary dark:hover:bg-secondary dark:hover:text-primary" data-filter="beverages">Beverages</button>
+                </div>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="menu-grid">
+                
+                <!-- Menu Item 1 -->
+                <div class="menu-item glass-card group" data-category="waffles">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://ar-hosting.pages.dev/1783713945042.jpg" alt="Belgian Chocolate Waffle" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur text-primary text-sm font-bold px-3 py-1 rounded-full">₹180</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Belgian Chocolate Waffle</h3>
+                        <p class="text-text/70 dark:text-darkText/70 text-sm mb-4 line-clamp-2">Classic crispy waffle smothered in premium dark and milk Belgian chocolate.</p>
+                        <button class="w-full py-2 border border-primary text-primary rounded-full hover:bg-primary hover:text-white transition-colors dark:border-secondary dark:text-secondary dark:hover:bg-secondary dark:hover:text-primary">Quick Order</button>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2 -->
+                <div class="menu-item glass-card group" data-category="waffles">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://ar-hosting.pages.dev/1783713870719.photo-1587314168485-3236d6710814" alt="Kunafa Croffle" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur text-primary text-sm font-bold px-3 py-1 rounded-full">₹220</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Kunafa Croffle</h3>
+                        <p class="text-text/70 dark:text-darkText/70 text-sm mb-4 line-clamp-2">A unique fusion! Buttery croffle topped with crispy kunafa dough and rich pistachio cream.</p>
+                        <button class="w-full py-2 border border-primary text-primary rounded-full hover:bg-primary hover:text-white transition-colors dark:border-secondary dark:text-secondary dark:hover:bg-secondary dark:hover:text-primary">Quick Order</button>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 -->
+                <div class="menu-item glass-card group" data-category="waffles">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://ar-hosting.pages.dev/1783713872323.photo-1551024506-0bccd828d307" alt="Mini Pancake Stack" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur text-primary text-sm font-bold px-3 py-1 rounded-full">₹150</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Mini Pancake Stack</h3>
+                        <p class="text-text/70 dark:text-darkText/70 text-sm mb-4 line-clamp-2">Fluffy mini pancakes drizzled with Nutella and topped with fresh strawberries.</p>
+                        <button class="w-full py-2 border border-primary text-primary rounded-full hover:bg-primary hover:text-white transition-colors dark:border-secondary dark:text-secondary dark:hover:bg-secondary dark:hover:text-primary">Quick Order</button>
+                    </div>
+                </div>
+
+                <!-- Menu Item 4 -->
+                <div class="menu-item glass-card group" data-category="beverages">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://ar-hosting.pages.dev/1783713949492.jpg" alt="Classic Brown Sugar Boba" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur text-primary text-sm font-bold px-3 py-1 rounded-full">₹190</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Classic Brown Sugar Boba</h3>
+                        <p class="text-text/70 dark:text-darkText/70 text-sm mb-4 line-clamp-2">Rich brown sugar syrup with fresh milk and chewy tapioca pearls.</p>
+                        <button class="w-full py-2 border border-primary text-primary rounded-full hover:bg-primary hover:text-white transition-colors dark:border-secondary dark:text-secondary dark:hover:bg-secondary dark:hover:text-primary">Quick Order</button>
+                    </div>
+                </div>
+
+                <!-- Menu Item 5 -->
+                <div class="menu-item glass-card group" data-category="beverages">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://ar-hosting.pages.dev/1783713955612.jpg" alt="Belgian Chocolate Shake" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur text-primary text-sm font-bold px-3 py-1 rounded-full">₹200</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Belgian Chocolate Shake</h3>
+                        <p class="text-text/70 dark:text-darkText/70 text-sm mb-4 line-clamp-2">Thick, creamy milkshake made with our signature Belgian chocolate.</p>
+                        <button class="w-full py-2 border border-primary text-primary rounded-full hover:bg-primary hover:text-white transition-colors dark:border-secondary dark:text-secondary dark:hover:bg-secondary dark:hover:text-primary">Quick Order</button>
+                    </div>
+                </div>
+
+                <!-- Menu Item 6 -->
+                <div class="menu-item glass-card group" data-category="waffles">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://ar-hosting.pages.dev/1783713875466.photo-1606313564200-e75d5e30476c" alt="Triple Chocolate Brownie" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur text-primary text-sm font-bold px-3 py-1 rounded-full">₹160</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Triple Chocolate Brownie</h3>
+                        <p class="text-text/70 dark:text-darkText/70 text-sm mb-4 line-clamp-2">Fudgy, gooey brownie loaded with white, milk, and dark chocolate chunks.</p>
+                        <button class="w-full py-2 border border-primary text-primary rounded-full hover:bg-primary hover:text-white transition-colors dark:border-secondary dark:text-secondary dark:hover:bg-secondary dark:hover:text-primary">Quick Order</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-12 reveal">
+                <a href="#" class="inline-flex items-center gap-2 text-primary dark:text-secondary font-medium hover:text-accent transition-colors">
+                    View Full Menu
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="py-24 bg-white dark:bg-darkSurface transition-colors duration-300">
+        <div class="container mx-auto px-6 max-w-7xl">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">Instagram Worthy</h2>
+                <p class="text-text/70 dark:text-darkText/70 max-w-2xl mx-auto">Follow us <a href="#" class="text-accent hover:underline">@thewafflecrunch.in</a></p>
+            </div>
+
+            <div class="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
+                <!-- Gallery Item 1 -->
+                <div class="break-inside-avoid reveal delay-100 img-zoom-container rounded-2xl overflow-hidden cursor-pointer">
+                    <img src="https://ar-hosting.pages.dev/1783713945042.jpg" alt="Waffle" class="w-full h-auto" loading="lazy">
+                </div>
+                <!-- Gallery Item 2 -->
+                <div class="break-inside-avoid reveal delay-200 img-zoom-container rounded-2xl overflow-hidden cursor-pointer">
+                    <img src="https://ar-hosting.pages.dev/1783713870719.photo-1587314168485-3236d6710814" alt="Croffle" class="w-full h-auto" loading="lazy">
+                </div>
+                <!-- Gallery Item 3 -->
+                <div class="break-inside-avoid reveal delay-300 img-zoom-container rounded-2xl overflow-hidden cursor-pointer">
+                    <img src="https://ar-hosting.pages.dev/1783713872323.photo-1551024506-0bccd828d307" alt="Mini Pancakes" class="w-full h-auto" loading="lazy">
+                </div>
+                <!-- Gallery Item 4 -->
+                <div class="break-inside-avoid reveal delay-100 img-zoom-container rounded-2xl overflow-hidden cursor-pointer">
+                    <img src="https://ar-hosting.pages.dev/1783713952861.jpg" alt="Bubble Tea" class="w-full h-auto" loading="lazy">
+                </div>
+                <!-- Gallery Item 5 -->
+                <div class="break-inside-avoid reveal delay-200 img-zoom-container rounded-2xl overflow-hidden cursor-pointer">
+                    <img src="https://ar-hosting.pages.dev/1783713878487.photo-1606313564200-e75d5e30476c" alt="Brownie" class="w-full h-auto" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OUR STORY -->
+    <section id="about" class="py-24 relative overflow-hidden">
+        <div class="container mx-auto px-6 max-w-7xl relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="w-full lg:w-1/2 relative reveal">
+                    <div class="relative rounded-3xl overflow-hidden aspect-[4/5]">
+                        <img src="https://ar-hosting.pages.dev/1783713880852.photo-1554118811-1e0d58224f24" alt="Cafe Interior" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute -bottom-8 -right-8 bg-white dark:bg-darkSurface p-6 rounded-2xl shadow-xl hidden md:block border border-secondary dark:border-primary/20">
+                        <div class="text-4xl font-bold text-accent mb-1">4.9<span class="text-xl">★</span></div>
+                        <div class="text-sm font-medium">Google Reviews</div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-1/2 reveal delay-200">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6">Baked with Passion.</h2>
+                    <p class="text-lg text-text/80 dark:text-darkText/80 mb-6 font-light leading-relaxed">
+                        At The Waffle Crunch, we didn't just want to serve desserts; we wanted to create an experience. As Gujarat's very first authentic croffle destination, we've set a new standard for premium cafe experiences in Vadodara.
+                    </p>
+                    <p class="text-lg text-text/80 dark:text-darkText/80 mb-8 font-light leading-relaxed">
+                        From our rich Belgian chocolate to our perfectly brewed bubble teas, every item on our menu is a testament to our commitment to quality, freshness, and bringing pure happiness to every customer.
+                    </p>
+                    <div class="flex items-center gap-6">
+                        <div class="flex -space-x-4">
+                            <img class="w-12 h-12 rounded-full border-2 border-white object-cover" src="https://randomuser.me/api/portraits/women/1.jpg" alt="Customer">
+                            <img class="w-12 h-12 rounded-full border-2 border-white object-cover" src="https://randomuser.me/api/portraits/men/2.jpg" alt="Customer">
+                            <img class="w-12 h-12 rounded-full border-2 border-white object-cover" src="https://randomuser.me/api/portraits/women/3.jpg" alt="Customer">
+                            <div class="w-12 h-12 rounded-full border-2 border-white bg-secondary flex items-center justify-center text-primary text-xs font-bold">+5k</div>
+                        </div>
+                        <div class="text-sm font-medium text-text/70 dark:text-darkText/70">Happy<br>Customers</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ & VISIT US -->
+    <section id="visit" class="py-24 bg-white dark:bg-darkSurface transition-colors duration-300">
+        <div class="container mx-auto px-6 max-w-7xl">
+            <div class="flex flex-col lg:flex-row gap-16">
+                <!-- Location Info -->
+                <div class="w-full lg:w-1/2 reveal">
+                    <h2 class="text-4xl font-bold mb-8">Visit Us</h2>
+                    
+                    <div class="glass-card p-8 mb-8">
+                        <div class="flex items-start gap-4 mb-6">
+                            <div class="p-3 bg-secondary rounded-full text-primary mt-1">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-1">Address</h3>
+                                <p class="text-text/70 dark:text-darkText/70 text-sm leading-relaxed">
+                                    GF 11/12, Arundeep Complex,<br>
+                                    Alkapuri Road, Near Natubhai Circle,<br>
+                                    Paris Nagar, Diwalipura,<br>
+                                    Vadodara, Gujarat – 390007
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4 mb-6">
+                            <div class="p-3 bg-secondary rounded-full text-primary mt-1">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-1">Contact</h3>
+                                <a href="tel:+919998336898" class="text-text/70 dark:text-darkText/70 text-sm hover:text-accent transition-colors">+91 99983 36898</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="p-3 bg-secondary rounded-full text-primary mt-1">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-1">Hours</h3>
+                                <p class="text-text/70 dark:text-darkText/70 text-sm">Mon - Sun: 11:00 AM - 11:30 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <a href="https://maps.google.com/?q=The+Waffle+Crunch+Vadodara" target="_blank" class="btn-primary w-full text-center">Get Directions</a>
+                        <a href="tel:+919998336898" class="btn-outline px-6">Call Now</a>
+                    </div>
+                </div>
+
+                <!-- FAQ -->
+                <div class="w-full lg:w-1/2 reveal delay-200">
+                    <h2 class="text-4xl font-bold mb-8">FAQ</h2>
+                    <div class="space-y-4" id="faq-accordion">
+                        
+                        <div class="border border-text/10 rounded-2xl overflow-hidden dark:border-primary/20">
+                            <button class="w-full px-6 py-4 text-left font-bold flex items-center justify-between hover:bg-secondary/20 transition-colors" onclick="toggleFaq(this)">
+                                <span>Do you offer delivery?</span>
+                                <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </button>
+                            <div class="px-6 pb-4 text-text/70 dark:text-darkText/70 text-sm hidden">
+                                Yes! We are available on Zomato and Swiggy for home delivery across Vadodara.
+                            </div>
+                        </div>
+
+                        <div class="border border-text/10 rounded-2xl overflow-hidden dark:border-primary/20">
+                            <button class="w-full px-6 py-4 text-left font-bold flex items-center justify-between hover:bg-secondary/20 transition-colors" onclick="toggleFaq(this)">
+                                <span>Is there parking available?</span>
+                                <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </button>
+                            <div class="px-6 pb-4 text-text/70 dark:text-darkText/70 text-sm hidden">
+                                Yes, there is ample two-wheeler and four-wheeler parking available near the complex.
+                            </div>
+                        </div>
+
+                        <div class="border border-text/10 rounded-2xl overflow-hidden dark:border-primary/20">
+                            <button class="w-full px-6 py-4 text-left font-bold flex items-center justify-between hover:bg-secondary/20 transition-colors" onclick="toggleFaq(this)">
+                                <span>What is a Croffle?</span>
+                                <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </button>
+                            <div class="px-6 pb-4 text-text/70 dark:text-darkText/70 text-sm hidden">
+                                A croffle is a delicious hybrid of a croissant and a waffle. We bake buttery croissant dough in a waffle iron, resulting in a crispy outside and flaky inside.
+                            </div>
+                        </div>
+
+                        <div class="border border-text/10 rounded-2xl overflow-hidden dark:border-primary/20">
+                            <button class="w-full px-6 py-4 text-left font-bold flex items-center justify-between hover:bg-secondary/20 transition-colors" onclick="toggleFaq(this)">
+                                <span>Do you accept card payments?</span>
+                                <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </button>
+                            <div class="px-6 pb-4 text-text/70 dark:text-darkText/70 text-sm hidden">
+                                Yes, we accept all major Credit/Debit cards, UPI, Google Pay, and Cash.
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAP EMBED -->
+    <section class="h-96 w-full relative grayscale hover:grayscale-0 transition-all duration-700 opacity-80 hover:opacity-100">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3691.0772718105747!2d73.1647413!3d22.3149000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395fc8b76a0a0b15%3A0x80540707a0c8b6b2!2sThe%20Waffle%20Crunch!5e0!3m2!1sen!2sin!4v1698421000000!5m2!1sen!2sin" class="w-full h-full border-0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-primary text-secondary pt-20 pb-10">
+        <div class="container mx-auto px-6 max-w-7xl">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                
+                <!-- Brand -->
+                <div class="lg:col-span-1">
+                    <a href="#" class="text-3xl font-display font-bold text-white mb-6 inline-block">TWC.</a>
+                    <p class="text-secondary/70 text-sm mb-6 leading-relaxed">
+                        Gujarat's First Croffle Spot.<br>
+                        Serving happiness wrapped in premium Belgian chocolate.
+                    </p>
+                    <div class="flex gap-4">
+                        <!-- Instagram -->
+                        <a href="#" class="w-10 h-10 rounded-full bg-secondary/10 flex items-center justify-center hover:bg-accent hover:text-white transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                        </a>
+                        <!-- Facebook -->
+                        <a href="#" class="w-10 h-10 rounded-full bg-secondary/10 flex items-center justify-center hover:bg-accent hover:text-white transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Links -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 tracking-wider">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#menu" class="text-secondary/70 hover:text-white transition-colors text-sm">Our Menu</a></li>
+                        <li><a href="#about" class="text-secondary/70 hover:text-white transition-colors text-sm">Our Story</a></li>
+                        <li><a href="#gallery" class="text-secondary/70 hover:text-white transition-colors text-sm">Gallery</a></li>
+                        <li><a href="#visit" class="text-secondary/70 hover:text-white transition-colors text-sm">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 tracking-wider">Legal</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-secondary/70 hover:text-white transition-colors text-sm">Privacy Policy</a></li>
+                        <li><a href="#" class="text-secondary/70 hover:text-white transition-colors text-sm">Terms of Service</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 tracking-wider">Contact Us</h4>
+                    <ul class="space-y-3">
+                        <li class="text-secondary/70 text-sm">hello@thewafflecrunch.com</li>
+                        <li class="text-secondary/70 text-sm">+91 99983 36898</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="border-t border-secondary/20 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+                <p class="text-secondary/50 text-xs">
+                    &copy; 2023 The Waffle Crunch. All rights reserved.
+                </p>
+                <p class="text-secondary/50 text-xs">
+                    Designed with ♥ in Vadodara
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>
